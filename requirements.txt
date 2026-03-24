@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+playwright
+openai
+python-dotenv
+sqlalchemy
+apscheduler
+python-multipart
+PyPDF2
+scrapy
+pyjwt
+passlib[bcrypt]

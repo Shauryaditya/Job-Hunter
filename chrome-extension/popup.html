@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Job Hunter Pro</title>
+  <style>
+    body { width: 320px; padding: 20px; font-family: 'Inter', sans-serif; background: #0d0f17; color: white; margin: 0; box-sizing: border-box; }
+    h2 { font-size: 18px; margin-top: 0; margin-bottom: 20px; text-align: center; color: #f8fafc; }
+    input, button { width: 100%; box-sizing: border-box; padding: 12px; margin-bottom: 12px; border-radius: 8px; border: none; font-size: 14px; outline: none; }
+    input { background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.1); }
+    input:focus { border-color: #4f46e5; }
+    button { background: linear-gradient(135deg, #4f46e5, #38bdf8); color: white; cursor: pointer; font-weight: bold; transition: transform 0.2s; }
+    button:disabled { background: #333; cursor: not-allowed; opacity: 0.7; }
+    button:active { transform: scale(0.98); }
+    #auth-section, #track-section { display: none; }
+    .success { color: #10b981; background: rgba(16,185,129,0.1); padding: 8px; border-radius: 4px; text-align: center; font-size: 0.9em; margin-top: 8px; }
+    .error { color: #ef4444; background: rgba(239,68,68,0.1); padding: 8px; border-radius: 4px; text-align: center; font-size: 0.9em; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h2>Job Hunter Pro</h2>
+  
+  <div id="auth-section">
+    <p style="font-size: 0.9em; color: #94a3b8; text-align: center; margin-top: 0;">Connect your local dashboard</p>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button id="login-btn">Login to Sync</button>
+    <div id="auth-msg"></div>
+  </div>
+
+  <div id="track-section">
+    <p style="font-size: 0.9em; color: #94a3b8; text-align: center; margin-top: 0;">Securely synced. Ready to track.</p>
+    <button id="track-btn">✨ Track & Tailor This Job</button>
+    <div id="track-msg"></div>
+
+    <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 20px 0;">
+    
+    <p style="font-size: 0.9em; color: #94a3b8; text-align: center; margin-top: 0;">Auto-Fill Application Settings</p>
+    <input type="text" id="profile-name" placeholder="Full Name" />
+    <input type="email" id="profile-email" placeholder="Email Address" />
+    <input type="text" id="profile-phone" placeholder="Phone Number" />
+    <textarea id="profile-resume" placeholder="Paste your raw Resume text here to let AI answer application questions automatically." style="width: 100%; height: 80px; box-sizing: border-box; padding: 12px; margin-bottom: 12px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.1); color: white; resize: none; font-family: inherit; font-size: 14px;"></textarea>
+    <button id="save-profile-btn" style="background: #3f3f46;">Save Profile</button>
+    
+    <button id="autofill-btn" style="background: linear-gradient(135deg, #10b981, #059669); margin-top: 12px;">🪄 Auto-Fill Form</button>
+    <div id="autofill-msg"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

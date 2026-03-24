@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Job Hunter Pro",
+  "version": "1.0",
+  "description": "Scrape jobs directly from your browser into your Dashboard.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
